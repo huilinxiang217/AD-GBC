@@ -1,3 +1,7 @@
+**[第一阶段 · Agent 相关研究进展综述](Web-upload/related_work.md)**
+
+[课程报告](report.md) · [查新记录](Web-upload/evidence/search.md) · [汇报](Web-upload/course.pptx) · 本地运行请先按报告整理目录
+
 # AD-GBC
 The official implementation of the paper "AD-GBC: Anisotropic Granular-Ball Skip-Connection Refiner for UNet-Based Medical Image Segmentation" accepted in CVPR-2026.
 
